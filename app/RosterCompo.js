@@ -156,7 +156,7 @@ export default function RosterCompo() {
                       <img
                         src="/Other/crorepati.webp"
                         alt="Crorepati"
-                        className="h-14 w-14 object-contain"
+                        className="h-17 w-17 object-contain"
                       />
                       
                     </div>
@@ -165,7 +165,7 @@ export default function RosterCompo() {
                         <img
                           src="/Other/gold.webp"
                           alt="Gold"
-                          className="h-19 w-19 object-contain"
+                          className="h-22 w-22 object-contain"
                         />
                       )}
 
@@ -173,14 +173,14 @@ export default function RosterCompo() {
                         <img
                           src="/Other/green.webp"
                           alt="Green"
-                          className="h-19 w-19 object-contain"
+                          className="h-22 w-22 object-contain"
                         />
                       )}
                     </div>
              
 
                   {/* Member Details */}
-                  <div className="flex items-center justify-between gap-3">
+                  <div className="flex items-center justify-between gap-3 mt-3">
                     <div className="min-w-0 flex-1">
                       <h3 className="truncate text-lg font-bold leading-tight text-[#084fdd]">
                         {member.name}
