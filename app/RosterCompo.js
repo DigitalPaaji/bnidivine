@@ -132,7 +132,7 @@ export default function RosterCompo() {
             <div className="h-10 w-10 animate-spin rounded-full border-4 border-gray-200 border-t-blue-600" />
           </div>
         ) : (
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-8 lg:gap-12 md:grid-cols-2 xl:grid-cols-3">
             {filteredMembers.map((member) => {
               const colorStyles = getMemberColor(member.name);
               const initials = member.name
@@ -149,15 +149,35 @@ export default function RosterCompo() {
                   key={member._id}
                   className="group relative flex flex-col rounded-2xl border border-[#D5E3FF] bg-white p-5 shadow-[0_2px_5px_rgba(0,0,0,0.08)] transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
                 >
-                  {member.badge?.includes("Crorepati") && (
-                    <div className="absolute -left-3 -top-6 z-10">
+                                     <div className="flex items-center gap-1 absolute -left-3 -top-8 z-10">
+
+ {member.badge?.includes("Crorepati") && (
+                    <div className="">
                       <img
                         src="/Other/crorepati.webp"
                         alt="Crorepati"
-                        className="h-16 w-16 object-contain"
+                        className="h-14 w-14 object-contain"
                       />
+                      
                     </div>
-                  )}
+                      )}                      
+                      {member.badge?.includes("Gold") && (
+                        <img
+                          src="/Other/gold.webp"
+                          alt="Gold"
+                          className="h-19 w-19 object-contain"
+                        />
+                      )}
+
+                      {member.badge?.includes("Green") && (
+                        <img
+                          src="/Other/green.webp"
+                          alt="Green"
+                          className="h-19 w-19 object-contain"
+                        />
+                      )}
+                    </div>
+             
 
                   {/* Member Details */}
                   <div className="flex items-center justify-between gap-3">
@@ -257,24 +277,7 @@ export default function RosterCompo() {
                       )}
                     </div>
 
-                    {/* Member Badges */}
-                    <div className="flex items-center gap-1">
-                      {member.badge?.includes("Gold") && (
-                        <img
-                          src="/Other/gold.webp"
-                          alt="Gold"
-                          className="h-18 w-18 object-contain"
-                        />
-                      )}
 
-                      {member.badge?.includes("Green") && (
-                        <img
-                          src="/Other/green.webp"
-                          alt="Green"
-                          className="h-18 w-18 object-contain"
-                        />
-                      )}
-                    </div>
                   </div>
                 </div>
               );
